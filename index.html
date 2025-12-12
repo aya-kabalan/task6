@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online store</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Happy Home</h1>
+            <a href="./add.html" class="btn">control panel</a>
+        </nav>
+        <hr>
+    </header>
+    <main> 
+        <!--research section-->
+        <section class="searching">
+            <form>
+            <input type="text" class="search" placeholder="find the product here">
+            <button class="button">search</button>
+            </form>
+        </section>
+        <!--product filtering section-->
+        <section class="filter">
+            <form>
+            <select class="product">
+                <option value="All Products">All Products</option>
+                <option value="Clothes">Clothes</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Makeup">Makeup</option>
+            </select>
+            <select class="price">
+                <option value=" price low to up"> price low to up</option>
+                <option value="price up to low">price up to low</option>
+            </select>
+            <button class="view">view all products</button>
+        </form>
+        </section>
+        <!--product display section-->
+        <section class="slider">
+            <div class="cards">
+            </div>
+            <div class="butns">
+                <button id="next"><</button>
+                <button id="prev">></button>
+            </div>
+        </section>
+    </main>
+<script src="./assets/js/script.js"></script>   
+</body>
+</html>

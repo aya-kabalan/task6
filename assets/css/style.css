@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background:rgb(100, 37, 100);
+}
+header nav {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:30px;
+}
+header  h1{
+    text-shadow: 3px 3px 3px rgb(148, 49, 176);
+}
+header  .btn{
+    border-radius: 10px;
+    background: plum;
+    border: 4px solid plum;
+    text-decoration: none;
+    color:black;
+}
+header hr{
+    color: #8e2de2;
+    box-shadow:3px 3px 4px plum;
+}
+.searching{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.searching input{
+    background-color: plum;
+    color: black;
+    border-radius: 5px;
+    border:4px solid plum;
+}
+.searching button , .filter button{
+    background-color: plum;
+    border: 3px solid rgb(31, 29, 29);
+    border-radius: 5px ;
+}
+.filter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 10px;
+}
+.filter select {
+    background-color: plum;
+}
+.slider{
+    height: auto;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    margin: 60px auto;
+    width: 220px;
+    .cards{
+        display: flex;
+        font-size: 30px;
+        font-weight: 300; 
+        .card{
+            width: 200px;
+            flex-shrink: 0;
+            text-align: center;
+            margin: 0 10px;
+        }
+        .card img{
+            width: 90%;
+            flex-shrink: 0;
+            margin-top: 40px;
+        }
+        
+    }
+
+    .butns{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0;
+            position: absolute;
+            top:50%;
+            transform: translateY(-50%);
+            
+        }}
+        /*------------files add--------------*/
+.add {
+    h1{
+    margin-bottom: 20px;
+    margin-top: 100px;
+    text-align: center;
+}
+    form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+    
+
+    label{
+        font-size: 20px;
+        font-weight: 200;
+
+    }
+    input{
+        background-color: plum;
+        color: black;
+    }
+    select{
+        background-color: plum;
+    }
+    #saveBtn{
+        display: none;
+    }
+}}
+.table{
+    h1{
+        margin-bottom: 20px;
+        margin-top: 100px;
+        text-align: center; 
+    }
+    table{
+        border: 5px solid rgb(227, 148, 174);
+        border-radius: 5px;
+        margin: auto ;
+        min-width: 800px;
+        border-collapse: collapse;}
+        th,td{
+            border:2px solid plum;
+        }
+    table thead tr{
+        gap:10px;
+        padding: 5px;
+        margin: 8px;
+        font-size: 20px;
+        font-weight: 200px;
+    }
+}
+
+

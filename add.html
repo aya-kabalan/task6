@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online store</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Control Panel</h1>
+            <a href="./index.html" class="btn">back button</a>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <!--add and update-->
+        <section class="add">
+            <h1>Add/Edit Product:</h1>
+            <form>
+                <label>Product Name:</label>
+                <input type="text"  id="name" placeholder="write the product name">
+                <label>Price Product:</label>
+                <input type="text" id="price" placeholder="write product price">
+                <label>Category:</label>
+                <select id="category">
+                    <option value="clothes">clothes</option>
+                    <option value="Electronics">electronics</option>
+                    <option value="Makeup">makeup</option>
+                </select>
+                <label>Image Url:</label>
+                <input type="url" id="image" placeholder="write image url">
+                <input type="button" value="add product" id="addBtn">
+                <input type="button" value="save edit" id="saveBtn">
+            </form>
+        </section>
+        <!--products tabel-->
+    <section class="table">
+            <h1>Product tabel:</h1>
+        <table border="1">
+            <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Category</th>
+                <th>Imge_url</th>
+                <th>control</th>
+            </tr>  
+            </thead>
+            <tbody id="table-body">
+            </tbody>
+        </table>
+    </section>
+    </main>
+<script src="./assets/js/add.js"></script> 
+</body>
+</html>
